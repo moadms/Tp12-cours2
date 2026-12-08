@@ -52,6 +52,12 @@ Tp12-cours2/
 ### 2. Appel sécurisé avec `UsernameToken` (`student` / `secret123`)
 ![SoapUI WS-Security](docs/images/02-soapui-ws-security.png)
 
+### 3. Exécution en direct : WSDL & Tests dans Chrome / Wizdler
+![WSDL Live Chrome](docs/images/03-wsdl-chrome-live.jpg)
+![Wizdler Opérations](docs/images/04-wizdler-operations-live.jpg)
+![Wizdler Requête FindPerson](docs/images/05-wizdler-request-findperson.png)
+![Wizdler Réponse FindPerson](docs/images/06-wizdler-response-findperson.png)
+
 ---
 
 ## 🚀 Exécution & Tests
